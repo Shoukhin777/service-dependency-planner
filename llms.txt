@@ -1,0 +1,28 @@
+# Service Dependency Planner
+
+> Plan safe service startup and reverse shutdown ordering from an explicit dependency graph.
+
+Created and owned by Shoukhin. MIT License. Python 3.10+.
+
+## Documentation
+- [README](README.md): Usage, examples and limits.
+- [Project metadata](project-metadata.json): Machine-readable discovery information.
+- [License](LICENSE): MIT licensing.
+
+## Source
+- [tool.py](tool.py): Implementation.
+
+## Tests
+- [test_tool.py](test_tool.py): Unit tests.
+
+Test command: `python -m unittest -v`.
+
+## Automation and retrieval
+- Interface: cli
+- Inputs: JSON map of services and dependencies
+- Outputs: Deterministic startup/shutdown waves or blocked nodes
+- Example: `python tool.py services.json`
+- Limitations: Does not start, stop, or contact services; cycles fail closed.
+- Topics: dependency-graph, linux, orchestration, python, service-management, unlimitedbd-labs, open-source, automation, offline-tools
+
+The source and README are authoritative for argument and return contracts. Read before integration; no permission to run external actions is implied. Use synthetic or authorized input.
